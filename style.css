@@ -161,3 +161,20 @@ footer {
 }
 
 /* Mobile Responsive
+/* Profile Picture */
+
+.profile-picture {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #c084fc;
+    box-shadow: 0 0 25px rgba(192, 132, 252, 0.6);
+    margin-bottom: 25px;
+    transition: transform 0.3s ease;
+}
+
+.profile-picture:hover {
+    transform: scale(1.08);
+}
+
